@@ -1,1 +1,1 @@
-under development - better check the [[Screenshots]]
+under development - better check the [[Screenshots|2 Screenshots]]
