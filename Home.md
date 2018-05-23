@@ -4,3 +4,4 @@ WpfEyes is a XEyes clone for Windows. So if you are struggeling to find your Mou
 
 It is based on Windows Presentation Foundation (Wpf) – so it is up to date and ready for Windows 10.
 
+![Standard view](http://www.mecke.net/images/WpfEyes1.PNG)
