@@ -6,6 +6,6 @@ There are many implementations out there, but this one
 * and save the setup for the next startup
 * run several instances via Autostart
 
-Check the [[2 Screenshots|Screenshots]] if it suits your purpose.
+Check the [[Screenshots|2 Screenshots]] if it suits your purpose.
 
-The [[3 Documentation|Documentation]] is great as well ;-)
+The [[Documentation|3 Documentation]] is great as well ;-)
