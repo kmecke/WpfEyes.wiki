@@ -8,7 +8,7 @@ WpfEyes comes with the following features. Right click on the eyes to unleash th
 
 Further:
 * Adjust the refresh rate
-* Adjust the Transperancy
+* Adjust the Transparency
 * Adjust the background color
 
 ... and finally: You can save those settings to an xml file
