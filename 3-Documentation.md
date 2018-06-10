@@ -22,8 +22,10 @@ If you want to have your Eyes starting up with your login, then put a shortcut i
 * It will bring you to your personal startup folder. Add the shortcut there via drag and alt - drop.
 
 or via Explorer:
+
 C:\Users\<username>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
 
 Example: For me this folder is
+
 C:\Users\kmeck\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
 
